@@ -1,0 +1,22 @@
+{
+  "model": "coco17",
+  "keypoints": [
+    [0.50, 0.10, 1.0],  // nose
+    [0.45, 0.08, 1.0],  // left eye (unused)
+    [0.55, 0.08, 1.0],  // right eye (unused)
+    [0.42, 0.10, 1.0],  // left ear (unused)
+    [0.58, 0.10, 1.0],  // right ear (unused)
+    [0.42, 0.28, 1.0],  // 5 left shoulder
+    [0.58, 0.28, 1.0],  // 6 right shoulder
+    [0.35, 0.40, 1.0],  // 7 left elbow
+    [0.68, 0.40, 1.0],  // 8 right elbow
+    [0.30, 0.55, 1.0],  // 9 left wrist (front arm extended)
+    [0.70, 0.55, 1.0],  // 10 right wrist (top hand)
+    [0.45, 0.55, 1.0],  // 11 left hip
+    [0.55, 0.55, 1.0],  // 12 right hip
+    [0.40, 0.78, 1.0],  // 13 left knee (front knee bent)
+    [0.58, 0.80, 1.0],  // 14 right knee (back knee straighter)
+    [0.38, 0.95, 1.0],  // 15 left ankle (front foot planted)
+    [0.60, 0.98, 1.0]   // 16 right ankle (back foot on toe)
+  ]
+}
